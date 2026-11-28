@@ -12,7 +12,7 @@ SHA256:I34sngSIKEYRrPufSyAF1DN7VgDdCIqzc1BZQJSyBX8
 | File | Use |
 | --- | --- |
 | `hornesci-release.pub` | the key for `ssh-keygen -Y verify` (OpenSSH 8.1+) |
-| `hornesci-release.pem` | the same key for `openssl pkeyutl -verify` (OpenSSL 1.1.1+, RHEL 8) |
+| `hornesci-release.pem` | the same key for `openssl dgst -verify` (OpenSSL 1.1.1+, RHEL 8) |
 | `keygen.sh` | makes a new release key pair outside any git work tree |
 | `pem.sh` | prints the PEM form of an ecdsa-sha2-nistp256 key line |
 | `unlock.py` | issues and verifies timed billing-arm unlock keys |
