@@ -1,5 +1,6 @@
 # Private keys never enter this repository.
-*_ed25519
+release_*
+!release_*.pub
 *.key
 *private*
 signing.conf.local
