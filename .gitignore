@@ -1,0 +1,5 @@
+# Private keys never enter this repository.
+*_ed25519
+*.key
+*private*
+signing.conf.local
